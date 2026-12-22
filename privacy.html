@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrooveStep プライバシーポリシー</title>
+<meta name="description" content="iOSアプリGrooveStepにおけるGoogle APIを通じて取得するユーザーデータの取り扱いについて定めるプライバシーポリシーです。">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--text:#122423;--muted:#465f5d;--border:#d6e4e2;--accent:#0f766e;--soft:#e5f5f3}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1414;--text:#ebf4f3;--muted:#9cb5b3;--border:#223a39;--accent:#2dd4bf;--soft:rgba(45,212,191,.14)}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI","Noto Sans CJK JP",sans-serif;line-height:1.8}
+.container{max-width:860px;margin:auto;padding:2.5rem 1.5rem}
+a{color:var(--accent)}code{background:var(--soft);padding:.22rem .6rem;border-radius:6px;overflow-wrap:anywhere}
+.meta{color:var(--muted)}h2{margin-top:2.25rem}
+</style>
+</head>
+<body>
+<div class="container">
+<p><a href="./">← GrooveStep トップページ</a></p>
+<h1>プライバシーポリシー / Privacy Policy</h1>
+<p class="meta">対象アプリ: GrooveStep（iOS）<br>最終更新日: 2026年12月22日</p>
+<p>本プライバシーポリシーは、iOSアプリ「GrooveStep」（以下「本アプリ」）における、Google APIを通じて取得するユーザーデータの取り扱いについて定めるものです。本アプリは、Google API Services User Data Policyに準拠してユーザーデータを取り扱います。</p>
+
+<h2>1. 利用するGoogle APIとスコープ</h2>
+<p>本アプリが利用するGoogle APIは<strong>Google Drive API v3</strong>のみであり、要求するOAuthスコープは以下の<strong>読み取り専用スコープのみ</strong>です。</p>
+<p>OAuthスコープ（読み取り専用）: <code>https://www.googleapis.com/auth/drive.readonly</code></p>
+<p>本アプリがGoogle Driveに対して行う操作は、次の2つに限られます。</p>
+<ul>
+<li>ユーザー自身のGoogle Drive内にある音声ファイルの一覧（ファイル名等のメタデータ）の取得</li>
+<li>再生に必要な音声データのダウンロード</li>
+</ul>
+<p>本アプリは、Google Drive内のファイルを<strong>編集・削除・共有・外部公開することは一切ありません</strong>。また、上記以外のGoogle APIやスコープ（Gmail、Googleカレンダー等）を利用することはありません。</p>
+
+<h2>2. データの保存場所とライフサイクル</h2>
+<ul>
+<li>Google Driveから取得した音声ファイルおよびメタデータは、再生処理のために<strong>ユーザー自身のiOS端末内のローカルストレージ</strong>（アプリ内キャッシュおよび一時ディレクトリ、最大5曲分）にのみ保存されます。</li>
+<li>端末内で解析した楽曲BPMや楽曲カタログ情報も、端末内のみに保存されます。</li>
+<li>音声データ、個人情報、アクセス履歴を、<strong>開発者や第三者の外部サーバーへ送信または収集することは一切ありません</strong>。本アプリには、ユーザーデータを収集する開発者側のサーバーは存在しません。</li>
+</ul>
+
+<h2>3. データの利用目的と第三者提供の禁止</h2>
+<ul>
+<li>Google Driveから取得したデータは、<strong>本アプリ内での楽曲照合および音楽再生機能の提供のみ</strong>に利用します。</li>
+<li>取得したデータを、<strong>広告配信、マーケティング、データ販売、第三者への提供、AIモデルの学習</strong>のいずれにも一切使用しません。</li>
+<li>人がユーザーデータを閲覧することはありません。データの処理はすべてユーザー自身の端末内で行われます。</li>
+</ul>
+
+<h2>4. Limited Use要件への準拠</h2>
+<p>GrooveStep’s use and transfer to any other app of information received from Google APIs will adhere to the <strong>Google API Services User Data Policy</strong>, including the <strong>Limited Use</strong> requirements.</p>
+<p>（日本語訳）GrooveStepがGoogle APIから受け取った情報の利用および他のアプリへの転送は、Limited Use（限定的利用）要件を含むGoogle API Services User Data Policyに準拠します。</p>
+
+<h2>5. アクセス権限の取り消しとデータの削除</h2>
+<p>ユーザーは、Googleアカウントの権限設定から、本アプリへのGoogle Driveへのアクセス許可をいつでも取り消すことができます。また、本アプリを端末から削除すると、端末内に保存された一時キャッシュ等のデータもすべて削除されます。開発者側のサーバーにはユーザーデータが保存されていないため、削除を依頼する必要のあるデータは存在しません。</p>
+
+<h2>6. 本ポリシーの変更</h2>
+<p>本プライバシーポリシーを変更する場合は、本ページに改定後の内容と最終更新日を掲載します。データの利用目的やスコープに重要な変更がある場合は、変更後の内容を本ページでお知らせします。</p>
+
+<h2>7. お問い合わせ</h2>
+<p>本ポリシーに関するお問い合わせは、開発者（Shirasame-46）のGitHubアカウント経由でご連絡ください。</p>
+</div>
+</body>
+</html>
