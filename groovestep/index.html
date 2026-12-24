@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="S6UYpkkbwbSNRlqYWuUIaX8TM5tHNXae5wPYWg_B3AA">
+<title>GrooveStep — 歩くテンポに、音楽がついてくる。</title>
+<meta name="description" content="GrooveStepは、iPhoneのモーションセンサーで歩行テンポ（SPM）を計測し、ユーザー自身のGoogle Driveにある音楽ファイルと楽曲カタログCSVを照合して、歩調に合うBPMの曲を自動選曲・シームレス再生するiOS向け個人用ミュージックプレイヤーです。">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--sub:#f3f8f8;--text:#122423;--muted:#465f5d;--border:#d6e4e2;--accent:#0f766e;--soft:#e5f5f3}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1414;--sub:#0f1c1c;--text:#ebf4f3;--muted:#9cb5b3;--border:#223a39;--accent:#2dd4bf;--soft:rgba(45,212,191,.14)}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI","Noto Sans CJK JP",sans-serif;line-height:1.75}
+a{color:var(--accent)}.container{max-width:1080px;margin:auto;padding:0 1.5rem}
+header{border-bottom:1px solid var(--border)}header .container{display:flex;justify-content:space-between;align-items:center;min-height:4.25rem}
+.brand{font-weight:800;font-size:1.125rem;color:var(--text);text-decoration:none}
+nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-size:.9375rem}nav a.privacy{color:var(--accent);font-weight:600}
+.hero{padding:4.5rem 0;border-bottom:1px solid var(--border);background:radial-gradient(640px 320px at 88% 12%,var(--soft),transparent 72%),var(--bg)}
+.eyebrow{display:inline-block;padding:.35rem .85rem;border-radius:999px;background:var(--soft);color:var(--accent);font-size:.8125rem;font-weight:700}
+h1{font-size:clamp(2.4rem,5vw,3.6rem);margin:.75rem 0 0;line-height:1.12}
+.catch{font-size:clamp(1.25rem,2.4vw,1.65rem);font-weight:700;color:var(--accent);margin:.85rem 0 1.4rem}
+.lead{color:var(--muted);max-width:58ch}
+.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;margin-right:.75rem}
+.primary{background:var(--accent);color:#fff}.secondary{border:1px solid var(--border);color:var(--text)}
+section{padding:4rem 0}.alt{background:var(--sub);border-block:1px solid var(--border)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:1.75rem}
+.card h3{margin:.5rem 0}.card p{color:var(--muted);margin:0}
+.num{font-size:.8125rem;font-weight:800;color:var(--accent);background:var(--soft);padding:.25rem .65rem;border-radius:999px}
+code{background:var(--soft);padding:.22rem .6rem;border-radius:6px;overflow-wrap:anywhere}
+footer{background:var(--sub);border-top:1px solid var(--border);padding:2.5rem 0;color:var(--muted);font-size:.875rem}
+@media(max-width:900px){.grid,.grid2{grid-template-columns:1fr}nav a.anchor{display:none}}
+</style>
+</head>
+<body>
+<header><div class="container">
+<a class="brand" href="./">GrooveStep</a>
+<nav><a class="anchor" href="#how">仕組み</a><a class="anchor" href="#features">主な機能</a><a class="anchor" href="#drive">Google Driveの利用</a><a class="privacy" href="privacy.html">プライバシーポリシー</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="container">
+<p class="eyebrow">iOS向け個人用ミュージックプレイヤー</p>
+<h1>GrooveStep</h1>
+<p class="catch">歩くテンポに、音楽がついてくる。</p>
+<p class="lead">GrooveStepは、iPhoneのモーションセンサー（CoreMotion）で歩行テンポ（SPM）を計測し、ユーザー自身のGoogle Driveにある音楽ファイルと楽曲カタログCSVを照合して、歩調に合うBPMの曲を自動選曲・シームレス再生する個人向けミュージックプレイヤーです。データはすべて端末内のみに保存され、外部サーバーへ送信されません。</p>
+<p><a class="btn primary" href="#how">仕組みを見る</a><a class="btn secondary" href="privacy.html">プライバシーポリシー</a></p>
+</div></section>
+<section class="alt" id="how"><div class="container">
+<h2>仕組み（3ステップ）</h2>
+<div class="grid">
+<div class="card"><span class="num">STEP 01</span><h3>歩行テンポ（SPM）を計測</h3><p>iPhoneのモーションセンサー（CoreMotion）を用いて、1分あたりの歩数（SPM）を計測します。</p></div>
+<div class="card"><span class="num">STEP 02</span><h3>Google Driveとカタログを照合</h3><p>ユーザー自身のGoogle Driveにある音楽ファイルと楽曲カタログCSVを読み取り専用で参照し、SPMに合うBPMの候補曲を選び出します。</p></div>
+<div class="card"><span class="num">STEP 03</span><h3>自動選曲・シームレス再生</h3><p>歩調に合った楽曲を自動で再生し、曲間も途切れにくくつなぎます。</p></div>
+</div></div></section>
+<section id="features"><div class="container">
+<h2>主な機能</h2>
+<div class="grid2">
+<div class="card"><h3>歩調に合わせた自動選曲</h3><p>CoreMotionで計測したSPMをもとに、楽曲カタログCSVのBPM情報と照合して再生します。</p></div>
+<div class="card"><h3>端末内BPM解析（Beat This!軽量版）</h3><p>CSVに未登録の曲でも、Core ML化した「Beat This!」軽量版モデルを使ってiPhone上でBPMを解析し、カタログへ追加できます。</p></div>
+<div class="card"><h3>自分のGoogle Driveライブラリを活用</h3><p>普段ご自身のGoogle Driveで管理している音楽ファイルと楽曲カタログCSVをそのまま参照します。</p></div>
+<div class="card"><h3>ローカル保存・外部送信なし</h3><p>取得した音楽データやBPM解析結果、歩行テンポ等のデータはiPhone端末内のみに保存され、外部サーバーへの送信は行いません。</p></div>
+</div></div></section>
+<section class="alt" id="drive"><div class="container">
+<h2>Google Driveの利用について</h2>
+<p>GrooveStepは、ユーザーがGoogleアカウントで明示的に許可した場合に限り、必要な最小限の読み取り権限でGoogle Driveへアクセスします。</p>
+<ul>
+<li>アプリ名: GrooveStep（iOS向け個人用ミュージックプレイヤー）</li>
+<li>使用するスコープ: <code>https://www.googleapis.com/auth/drive.readonly</code>（読み取り専用スコープのみ）</li>
+<li>利用目的: ユーザー自身のGoogle Driveに保存された音楽ファイルおよび楽曲カタログCSVを読み取り、iPhone上での自動選曲・BPM解析・音楽再生を実現するため</li>
+<li>行わない操作: Google Drive上のファイルの作成、編集、上書き、削除、共有設定の変更などの書き込み操作は一切行いません</li>
+<li>データの保存・送信: 取得したデータはすべてiPhone端末内のみに保存され、外部サーバーへの送信・保管、第三者提供、広告利用は行いません</li>
+<li>アクセス権の取り消し: Googleアカウントのセキュリティ設定からいつでもアクセス権を取り消すことができます</li>
+</ul>
+<p><a class="btn primary" href="privacy.html">プライバシーポリシーを読む</a></p>
+</div></section>
+</main>
+<footer><div class="container">
+<p><strong>GrooveStep</strong> — 歩くテンポに、音楽がついてくる。</p>
+<p><a href="privacy.html">プライバシーポリシー</a></p>
+<p>&copy; 2026 GrooveStep / Google Drive は Google LLC の商標です。</p>
+</div></footer>
+</body>
+</html>
